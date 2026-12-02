@@ -1,0 +1,345 @@
+
+.satellite-section {
+  margin-top: 28px;
+  scroll-margin-top: 95px;
+}
+
+.satellite-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.satellite-eyebrow {
+  color: #188B65;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.satellite-heading h2 {
+  color: #183D2C;
+  font-size: 21px;
+  letter-spacing: -0.6px;
+  margin: 8px 0 6px;
+}
+
+.satellite-heading p {
+  color: #8A978F;
+  font-size: 10px;
+  margin: 0;
+}
+
+.satellite-heading-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: #EAF7D9;
+  color: #548A26;
+  font-size: 23px;
+}
+
+.satellite-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(245px, 0.8fr);
+  gap: 17px;
+  align-items: start;
+}
+
+.satellite-map-card,
+.satellite-info-card,
+.satellite-upload-card,
+.satellite-note {
+  background: #FFFFFF;
+  border: 1px solid #E7EEE8;
+  border-radius: 13px;
+  padding: 16px;
+  min-width: 0;
+}
+
+.satellite-search {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 13px;
+}
+
+.satellite-search input {
+  min-width: 0;
+  flex: 1;
+  height: 40px;
+  border: 1px solid #E3EBE4;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  font-size: 10px;
+  color: #234433;
+}
+
+.satellite-search input:focus {
+  border-color: #059669;
+}
+
+.satellite-search button,
+.upload-button {
+  background: #064E3B;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 13px;
+  font-size: 10px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.satellite-search button:disabled {
+  opacity: 0.6;
+}
+
+.satellite-map {
+  height: 430px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #E7EEE8;
+}
+
+.farm-leaflet-map {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.map-instructions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 13px;
+  color: #718078;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.map-instruction-icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: #EAF7D9;
+  color: #548A26;
+  font-size: 15px;
+}
+
+.boundary-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.satellite-secondary,
+.satellite-danger {
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 9px;
+  font-weight: 700;
+  border: 1px solid #DCE8DE;
+  background: white;
+  color: #42604D;
+}
+
+.satellite-danger {
+  color: #B54747;
+  border-color: #F0DADA;
+}
+
+.satellite-secondary:disabled,
+.satellite-danger:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.satellite-side {
+  display: grid;
+  gap: 13px;
+}
+
+.satellite-info-card {
+  background: #064E3B;
+  color: white;
+  border: 0;
+  padding: 20px;
+}
+
+.satellite-card-label {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #B6D8C5;
+}
+
+.satellite-area-value {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-top: 13px;
+}
+
+.satellite-area-value small {
+  font-size: 12px;
+  color: #B6D8C5;
+  margin-left: 5px;
+}
+
+.satellite-info-card p {
+  color: #C1D9CB;
+  font-size: 9px;
+  margin: 8px 0 14px;
+}
+
+.satellite-progress {
+  height: 5px;
+  border-radius: 10px;
+  background: #356C56;
+  overflow: hidden;
+}
+
+.satellite-progress span {
+  display: block;
+  height: 100%;
+  background: #A3E635;
+  transition: width 0.2s;
+}
+
+.satellite-upload-card {
+  text-align: center;
+  padding: 21px 16px;
+}
+
+.upload-icon {
+  width: 39px;
+  height: 39px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  background: #EFF8E7;
+  color: #548A26;
+  border-radius: 11px;
+  font-size: 23px;
+}
+
+.satellite-upload-card h3 {
+  font-size: 13px;
+  color: #204532;
+  margin: 12px 0 6px;
+}
+
+.satellite-upload-card p {
+  color: #84928A;
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+.upload-button {
+  min-height: 36px;
+  margin-top: 7px;
+  cursor: pointer;
+}
+
+.upload-button input {
+  display: none;
+}
+
+.upload-hint {
+  display: block;
+  margin-top: 10px;
+  color: #9AA69E;
+  font-size: 8px;
+}
+
+.uploaded-preview {
+  margin-top: 15px;
+  border-top: 1px solid #E7EEE8;
+  padding-top: 13px;
+}
+
+.uploaded-preview img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.uploaded-preview span {
+  display: block;
+  margin-top: 7px;
+  font-size: 9px;
+  color: #52645A;
+  overflow-wrap: anywhere;
+}
+
+.satellite-note {
+  background: #F1F8EB;
+  border-color: #E0EED4;
+}
+
+.satellite-note strong {
+  color: #477D2B;
+  font-size: 10px;
+}
+
+.satellite-note p {
+  color: #708674;
+  font-size: 9px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.satellite-message {
+  margin-top: 12px;
+  border-radius: 8px;
+  padding: 11px 13px;
+  color: #176448;
+  background: #EAF7EF;
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .satellite-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .satellite-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .satellite-note {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .satellite-map {
+    height: 340px;
+  }
+
+  .satellite-search {
+    flex-direction: column;
+  }
+
+  .satellite-search button {
+    min-height: 38px;
+  }
+
+  .satellite-side {
+    grid-template-columns: 1fr;
+  }
+
+  .satellite-heading h2 {
+    font-size: 18px;
+  }
+}
